@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="280" viewBox="0 0 880 280" role="img" aria-labelledby="t">
+  <title id="t">Read-only commands like git status, git diff and grep run on their own. git commit, git push and rm wait for your approval.</title>
+  <defs>
+    <pattern id="hazard" width="24" height="24" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="24" height="24" fill="#FFC400"/>
+      <rect width="12" height="24" fill="#111111"/>
+    </pattern>
+  </defs>
+
+  <rect x="2" y="2" width="876" height="276" rx="14" fill="#FFFFFF" stroke="#111111" stroke-width="4"/>
+  <rect x="424" y="4" width="32" height="272" fill="url(#hazard)"/>
+
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" fill="#111111" font-size="26" font-weight="800">
+    <text x="40" y="58">Runs on its own</text>
+    <text x="496" y="58">Waits for your yes</text>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20">
+    <g fill="none" stroke="#111111" stroke-width="2">
+      <rect x="40" y="88" width="344" height="46" rx="8"/>
+      <rect x="40" y="148" width="344" height="46" rx="8"/>
+      <rect x="40" y="208" width="344" height="46" rx="8"/>
+    </g>
+    <g fill="#111111">
+      <rect x="496" y="88" width="344" height="46" rx="8"/>
+      <rect x="496" y="148" width="344" height="46" rx="8"/>
+      <rect x="496" y="208" width="344" height="46" rx="8"/>
+    </g>
+    <g fill="#111111">
+      <text x="58" y="118">git status</text>
+      <text x="58" y="178">git diff</text>
+      <text x="58" y="238">grep -rn "formatDate" src/</text>
+    </g>
+    <g fill="#FFFFFF">
+      <text x="514" y="118">git commit</text>
+      <text x="514" y="178">git push</text>
+      <text x="514" y="238">rm -rf build/</text>
+    </g>
+  </g>
+</svg>

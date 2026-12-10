@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1220" viewBox="0 -20 1080 1220" role="img" aria-labelledby="t">
+  <title id="t">The lazy senior dev with a ponytail, wearing a yellow hard hat</title>
+  <!-- Redrawn from the Ponytail logo by Dietrich Gebert (MIT). -->
+  <defs>
+    <path id="head" d="M300 300C380 150 500 120 650 125C820 135 930 230 970 380C1000 480 1000 600 990 700C970 820 930 890 820 940C760 975 640 960 520 935C390 915 330 870 260 810C220 750 205 690 215 600L225 450Z"/>
+    <path id="tail" d="M232 500C180 520 110 610 90 720C70 800 90 870 120 950C140 1020 140 1100 85 1190C150 1165 190 1120 200 1070C260 990 262 900 240 830C220 760 205 690 222 640L255 540Z"/>
+    <path id="dome" d="M265 260C270 70 450 15 620 15C810 15 945 100 960 260Z"/>
+    <clipPath id="domeClip"><use href="#dome"/></clipPath>
+    <pattern id="hazard" width="48" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="48" height="48" fill="#FFC400"/>
+      <rect width="24" height="48" fill="#111111"/>
+    </pattern>
+  </defs>
+
+  <!-- white halo so the ink stays visible on dark backgrounds -->
+  <g fill="#FFFFFF" stroke="#FFFFFF" stroke-width="56" stroke-linejoin="round">
+    <use href="#head"/>
+    <use href="#tail"/>
+    <use href="#dome"/>
+    <rect x="215" y="232" width="800" height="52" rx="26"/>
+  </g>
+
+  <use href="#tail" fill="#111111"/>
+  <use href="#head" fill="#FFFFFF" stroke="#111111" stroke-width="24" stroke-linejoin="round"/>
+
+  <!-- hair -->
+  <g fill="#111111">
+    <path d="M225 480C185 400 215 300 285 240L470 240C440 290 400 330 370 330C380 300 385 290 390 280C340 320 300 380 292 430L262 500Z"/>
+    <path d="M890 240L945 240C990 300 1005 360 1005 430L975 440C960 360 930 300 890 240Z"/>
+  </g>
+
+  <g fill="none" stroke="#111111" stroke-linecap="round" stroke-linejoin="round">
+    <!-- ear and hair tie -->
+    <path d="M262 530C215 520 215 455 250 455C285 460 270 500 245 495" stroke-width="16"/>
+    <path d="M195 515L225 560M215 505L240 545" stroke="#FFC400" stroke-width="12"/>
+    <!-- glasses -->
+    <path d="M285 422L488 428M495 420C515 385 650 405 672 450C660 505 560 515 520 485C495 465 480 440 495 420ZM674 455Q710 435 748 464M750 465C775 430 890 432 915 488C892 540 805 535 768 508C750 492 740 482 750 465ZM915 488L988 512" stroke-width="15"/>
+    <!-- unimpressed brows, nose, mouth -->
+    <path d="M475 312Q545 305 635 330M815 355Q875 343 935 360" stroke-width="26"/>
+    <path d="M640 625Q695 600 748 632" stroke-width="22"/>
+    <path d="M642 852Q735 868 790 825" stroke-width="19"/>
+    <!-- stubble -->
+    <path d="M262 720l4 6M285 750l3 8M290 790l8 4M345 835l2 10M430 840l4 8M505 888l8 3M548 878l6 2M620 820l8-4M668 828l2-12M700 600l8 4M610 595l2 8M752 585l10 3M780 610l4 8M710 900l8 6M770 905l6 4M825 912l8 4M870 880l10-4M912 840l6-8M930 800l12-6" stroke-width="10"/>
+  </g>
+
+  <!-- hard hat -->
+  <use href="#dome" fill="#FFC400"/>
+  <rect x="250" y="178" width="730" height="54" fill="url(#hazard)" clip-path="url(#domeClip)"/>
+  <use href="#dome" fill="none" stroke="#111111" stroke-width="22" stroke-linejoin="round"/>
+  <path d="M530 28L515 170M715 28L735 170" fill="none" stroke="#111111" stroke-width="18" stroke-linecap="round"/>
+  <rect x="215" y="232" width="800" height="52" rx="26" fill="#FFC400" stroke="#111111" stroke-width="22"/>
+</svg>

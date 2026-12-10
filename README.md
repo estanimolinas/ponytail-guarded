@@ -1,6 +1,26 @@
-# Ponytail Guarded
+<p align="center">
+  <img src="assets/logo-guarded.svg" width="200" alt="The lazy senior dev with a ponytail, wearing a yellow hard hat">
+  <br>
+  <sub>Based on <a href="https://github.com/DietrichGebert/ponytail">Ponytail</a> by <a href="https://github.com/DietrichGebert">Dietrich Gebert</a>. Logo redrawn from the original.</sub>
+</p>
 
-> A customized version of [Ponytail](https://github.com/DietrichGebert/ponytail), the lazy senior dev skill, with guardrails for teams that work on real codebases.
+<h1 align="center">Ponytail Guarded</h1>
+
+<p align="center">
+  <em>Same lazy senior dev. Now they ask before touching anything.</em>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/license-MIT-111111?style=flat-square" alt="MIT license">
+  <img src="https://img.shields.io/badge/made%20for-Claude%20Code-111111?style=flat-square" alt="Made for Claude Code">
+  <img src="https://img.shields.io/badge/writes-need%20approval-FFC400?style=flat-square" alt="Writes need approval">
+</p>
+
+<p align="center">
+  <img src="assets/command-gate.svg" width="880" alt="git status, git diff and grep run on their own; git commit, git push and rm wait for your approval">
+</p>
+
+A customized version of [Ponytail](https://github.com/DietrichGebert/ponytail), the lazy senior dev skill, with guardrails for teams that work on real codebases.
 
 Ponytail makes your AI agent write the smallest change that fully solves the task. **Ponytail Guarded** keeps that philosophy and adds four rules:
 
@@ -72,7 +92,7 @@ Command safety is an instruction to the model, not a sandbox. For hard enforceme
 
 ## Credits
 
-Based on [Ponytail](https://github.com/DietrichGebert/ponytail) by Dietrich Gebert, released under the MIT License. All credit for the original idea, the reuse ladder and the "lazy, not negligent" philosophy goes there.
+Based on [Ponytail](https://github.com/DietrichGebert/ponytail) by Dietrich Gebert, released under the MIT License. All credit for the original idea, the reuse ladder and the "lazy, not negligent" philosophy goes there. The logo is a redraw of the original one.
 
 ## License
 
